@@ -37,7 +37,7 @@ jobs:
           cache: npm
 
       - name: Instalar dependências
-        run: npm ci
+        run: npm install
 
       - name: Compilar projeto
         run: npm run build
@@ -58,7 +58,7 @@ jobs:
           cache: npm
 
       - name: Instalar dependências
-        run: npm ci
+        run: npm install
 
       - name: Rodar o lint
         run: npm run lint
@@ -79,7 +79,7 @@ jobs:
           cache: npm
 
       - name: Instalar dependências
-        run: npm ci
+        run: npm install
 
       - name: Executar testes unitários
         run: npm test
